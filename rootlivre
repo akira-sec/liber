@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>SUBSOLO</title>
+<title>ROOTLIVRE</title>
 
 <style>
 
@@ -102,7 +102,7 @@ comunicação
 
 <div class="section">
 guias
-<br> ├─ <a href="#">Privacidade - uma nova abordagem</a>
+<br> ├─ <a href="github.com/akira-sec/guias/blob/main/CyberWarfare2026.pdf">Privacidade - uma nova abordagem</a>
 <br> ├─ <a href="#">Modelos de Ameaça</a>
 <br> └─ <a href="#">Higiene Digital</a>
 </div>
