@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SUBSOLO</title>
+
+<style>
+
+body{
+background:black;
+color:#00ff9c;
+font-family:monospace;
+margin:0;
+padding:40px;
+text-align:center;
+}
+
+h1{
+font-size:48px;
+letter-spacing:5px;
+margin-bottom:40px;
+}
+
+#manifesto{
+max-width:750px;
+margin:auto;
+line-height:1.6;
+min-height:260px;
+white-space:pre-line;
+}
+
+button{
+margin-top:40px;
+padding:15px 40px;
+font-size:18px;
+background:black;
+border:1px solid #00ff9c;
+color:#00ff9c;
+cursor:pointer;
+font-family:monospace;
+display:none;
+}
+
+button:hover{
+background:#00ff9c;
+color:black;
+}
+
+#links{
+display:none;
+text-align:left;
+max-width:600px;
+margin:80px auto;
+}
+
+.section{
+margin-top:20px;
+line-height:1.8;
+}
+
+a{
+color:#6ad1ff;
+text-decoration:none;
+}
+
+a:hover{
+text-decoration:underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>DIGITAL WARFARE</h1>
+
+<div id="manifesto"></div>
+
+<button id="liberdadeBtn" onclick="mostrarLinks()">PRIMEIRO PASSO</button>
+
+<div id="links">
+
+<div class="section">
+sistemas operacionais
+<br> ├─ <a href="tails.net">Tails</a>
+<br> ├─ <a href="qubes-os.org">Qubes OS</a>
+<br> └─ <a href="debian.org">Linux</a>
+</div>
+
+<div class="section">
+navegadores
+<br> ├─ <a href="torproject.org">Tor Browser</a>
+<br> └─ <a href="librewolf.net">Hardened Firefox</a>
+</div>
+
+<div class="section">
+comunicação
+<br> ├─ <a href="signal.org">Signal</a>
+<br> ├─ <a href="getsession.org">Session</a>
+<br> └─ <a href="tuta.com">Email Encritptado</a>
+</div>
+
+<div class="section">
+guias
+<br> ├─ <a href="#">Privacidade - uma nova abordagem</a>
+<br> ├─ <a href="#">Modelos de Ameaça</a>
+<br> └─ <a href="#">Higiene Digital</a>
+</div>
+
+<div class="section">
+downloads
+<br> ├─ <a href="#">ferramentas</a>
+<br> └─ <a href="#">espelhos</a>
+</div>
+
+</div>
+
+<script>
+
+const texto = `Privacidade é liberdade.
+
+A internet se transformou em uma rede aberta — de pessoas, ideias e conhecimento.
+Hoje, grande parte dela foi transformada em um sistema de vigilância.
+
+Cada clique é registrado.
+Cada movimento é analisado.
+Cada usuário é tratado como um produto.
+
+Empresas rastreiam.
+Algoritmos perfilam.
+Plataformas acumulam poder sobre a comunicação humana.
+
+A chamada "Lei Felca" apresentada com o objetivo de proteger menores, levantou preocupações técnicas e sociais sobre como certas
+exigências podem afetar privacidade, software livre e a própria arquitetura aberta da internet. Quando leis passam a exigir verificação constante, sinalização de idade ou novos mecanismos de controle, é necessário perguntar:
+
+Quem realmente se beneficia desse modelo?
+Quais são os custos para a liberdade digital?
+E quem decide os limites da comunicação na rede?
+
+Este projeto existe como uma resposta simples e direta:
+preservar conhecimento que permita às pessoas recuperar autonomia na rede e declarar guerra direta contra qualquer ameaça contra a privacidade, seja ela uma empresa, instituição ou governo.
+
+Aqui você encontrará ferramentas, sistemas e guias que ajudam a proteger sua privacidade digital, entender como a tecnologia funciona e reduzir a vigilância sobre sua vida online.
+
+Não prometemos anonimato perfeito.
+Não prometemos soluções mágicas.
+
+Prometemos apenas uma coisa:
+acesso ao conhecimento necessário para que qualquer pessoa possa entender, aprender e proteger a própria liberdade digital.
+
+A internet não pertence a corporações.
+A internet não pertence a governos.
+
+A internet pertence às pessoas que a usam.
+
+Aprenda.
+Proteja-se.
+Compartilhe conhecimento.`
+
+let i = 0
+
+function digitar(){
+if(i < texto.length){
+document.getElementById("manifesto").innerHTML += texto.charAt(i)
+i++
+setTimeout(digitar, 25)
+}else{
+document.getElementById("liberdadeBtn").style.display="inline-block"
+}
+}
+
+function mostrarLinks(){
+document.getElementById("links").style.display="block"
+window.scrollTo({
+top: document.body.scrollHeight,
+behavior: "smooth"
+})
+}
+
+digitar()
+
+</script>
+
+</body>
+</html>
